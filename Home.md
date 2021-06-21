@@ -43,10 +43,10 @@ Question 1
 
 1 / 1 point
 
-Subqueries always process the outermost query first and the work inward.
+a. Subqueries always process the outermost query first and the work inward.
 
 
-- Subqueries always process the innermost query first and the work outward.
+b.- Subqueries always process the innermost query first and the work outward.
 
 
 Subqueries will process whichever query you indicate for them to process first. 
