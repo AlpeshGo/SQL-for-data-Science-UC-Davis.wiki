@@ -17,9 +17,9 @@ A Subquery or Inner query or Nested query is a query within SQL query and embedd
 ### Disadvantages Of Joins:
 
 - Disadvantage of using joins includes that they are not as easy to read as subqueries.
--More joins in a query means the database server has to do more work, which means that it is more time consuming process to retrieve data
--As there are different types of joins, it can be confusing as to which join is the appropriate type of join to use to yield the correct desired result set.
--Joins cannot be avoided when retrieving data from a normalized database, but it is important that joins are performed correctly, as incorrect joins can result in serious performance degradation and inaccurate query results.
+- More joins in a query means the database server has to do more work, which means that it is more time consuming process to retrieve data
+- As there are different types of joins, it can be confusing as to which join is the appropriate type of join to use to yield the correct desired result set.
+- Joins cannot be avoided when retrieving data from a normalized database, but it is important that joins are performed correctly, as incorrect joins can result in serious performance degradation and inaccurate query results.
 
 ### Advantages Of Subquery:
 
