@@ -37,65 +37,32 @@ A Subquery or Inner query or Nested query is a query within SQL query and embedd
 A subquery is easier to write, but a joint might be better optimized by the server. For example a Left Outer join typically works faster because servers optimize it.
 
 Week-3 Quiz
-Question 1
-
-**Which of the following statements is true regarding subqueries?**
-
+**Question 1 Which of the following statements is true regarding subqueries?**
 1 / 1 point
-
 a. Subqueries always process the outermost query first and the work inward.
+- b. Subqueries always process the innermost query first and the work outward.
+c. Subqueries will process whichever query you indicate for them to process first. 
 
-
-b.- Subqueries always process the innermost query first and the work outward.
-
-
-Subqueries will process whichever query you indicate for them to process first. 
-
-Question 2
-**If you can accomplish the same outcome with a join or a subquery, which one should you always choose?**
-
+**Question 2 If you can accomplish the same outcome with a join or a subquery, which one should you always choose?**
 1 / 1 point
+- a. Joins are usually faster, but subqueries can be more reliable, so it depends on your situation. 
+b. Whichever one you understand better and can write faster.
+c. A join because they are always faster
+d. A subquery because they are always faster
 
-- Joins are usually faster, but subqueries can be more reliable, so it depends on your situation. 
-
-
-Whichever one you understand better and can write faster.
-
-
-A join because they are always faster
-
-
-A subquery because they are always faster
-
-Question 3
-**The following diagram is a depiction of what type of join?**
-
-
+**Question 3 The following diagram is a depiction of what type of join?**
 1 / 1 point
+a. Right Join
+b. Left Join
+c. Full Outer Join
+- d. Inner Join
 
-Right Join
-
-
-Left Join
-
-
-Full Outer Join
-
-
-- Inner Join
-
-Question 4
-**Select which of the following statements are true regarding inner joins. (Select all that apply) **
-
+**Question 4 Select which of the following statements are true regarding inner joins. (Select all that apply) **
 1 / 1 point
-
-- Inner joins are one of the most popular types of joins use
-
-- There is no limit to the number of table you can join with an inner join. 
-
-- Performance will most likely worsen with the more joins you make
-
-Inner joins retrieve all matching and nonmatching rows from a table
+- a. Inner joins are one of the most popular types of joins use
+- b. There is no limit to the number of table you can join with an inner join. 
+- c. Performance will most likely worsen with the more joins you make
+d. Inner joins retrieve all matching and nonmatching rows from a table
 
 Question 5
 **Which of the following is true regarding Aliases? (Select all that apply.) **
