@@ -39,9 +39,9 @@ A subquery is easier to write, but a joint might be better optimized by the serv
 Week-3 Quiz
 **Question 1 Which of the following statements is true regarding subqueries?**
 1 / 1 point
- > Subqueries always process the outermost query first and the work inward.
- > Subqueries always process the innermost query first and the work outward.
- > Subqueries will process whichever query you indicate for them to process first. 
+ * Subqueries always process the outermost query first and the work inward.
+ * **Subqueries always process the innermost query first and the work outward.**
+ * Subqueries will process whichever query you indicate for them to process first. 
 
 **Question 2 If you can accomplish the same outcome with a join or a subquery, which one should you always choose?**
 1 / 1 point
