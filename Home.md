@@ -36,7 +36,8 @@ A Subquery or Inner query or Nested query is a query within SQL query and embedd
 ### Conclusion :
 A subquery is easier to write, but a joint might be better optimized by the server. For example a Left Outer join typically works faster because servers optimize it.
 
-Week-3 Quiz
+### Week-3 Quiz
+
 **Question 1 Which of the following statements is true regarding subqueries?**
 1 / 1 point
  * Subqueries always process the outermost query first and the work inward.
