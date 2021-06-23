@@ -15,8 +15,195 @@ We introduced ER diagrams and the concept of database modeling in this module. N
 * [Data Modeling 101](http://www.agiledata.org/essays/dataModeling101.html)
 * [What is Data Modeling - An Introduction for Business Analysts](http://business-analysis-excellence.com/what-is-data-modeling/)
 * [Wikipedia: Data Modeling](https://en.wikipedia.org/wiki/Data_modeling)
+----------------------------------------------------------------------------------------------
+### Module 1 Quiz
+
+_**Q. 1 Select the jobs below that may use SQL in their work (select all that apply).**_
+
+* **Data Analyst**
+* **Data Scientist**
+* **QA Engineer**
+* **Backend Developer**
+* **DBA**
+----------------------------------------------------------------------------------------------
+
+_**Q. 2How does a data scientist and DBA differ in how they use SQL?**_
+
+* **DBAs manage the database for other users.**
+* DBA’s are the only ones who merge datasets together. 
+* Data scientists don’t write complex queries.
+* Data scientists only query the database and don’t create tables.
+----------------------------------------------------------------------------------------------
+
+**_Q. 3 Which of the following statements are true of Entity Relationship (ER) Diagrams?_**
+
+*** They usually are represented in a visual format.**
+*** They show you the relationships between tables.**
+***They are usually a representation of a business process.**
+* They only represent entities in the diagram.
+* They speed up your querying time. 
+*** They identify the Primary Keys**
+----------------------------------------------------------------------------------------------
+
+_**Q. 4 Select the query below that will retrieve all columns from the customers table.**_
+
+1
+SELECT (*) FROM customers
+
+1
+SELECT * FROM customers
+
+1
+RETRIEVE * FROM customers
+
+123456789
+SELECT
+FirstName
+,LastName
+,Address
+,City
+,State
+,ZipCode
+,PhoneNumber
+FROM customers
+Correct
+See the video entitled, "Retrieving Data with a Select Statement" for more information.
+
+5.
+Question 5
+Select the query that will retrieve only the Customer First Name, Last Name, and Company.
+
+1 / 1 point
+
+123456
+SELECT
+FirstName 
+LastName 
+Company
+FROM customers
 
 
+123456
+SELECT
+FirstName 
+,LastName
+ Company
+FROM customers
+
+
+123456
+SELECT 
+FirstName
+,LastName
+,Company
+FROM customers
+
+
+1
+SELECT * FROM customers
+Correct
+See the video entitled, "Retrieving Data with a Select Statement" for more information.
+
+6.
+Question 6
+The ER diagram below is depicting what kind of relationship between the EMPLOYEES and CUSTOMERS tables?
+
+
+1 / 1 point
+
+One-to-one
+
+
+One-to-many
+
+
+Many-to-one
+
+
+Many-to-many
+
+Correct
+See the video entitled, "Data Models, Part 3: Relational vs. Transactional Models" for more information.
+
+7.
+Question 7
+The data model depicted in the ER diagram below could be described as a _______________.
+
+
+1 / 1 point
+
+Relational Model
+
+
+Transactional Model
+
+
+Star Schema
+
+Correct
+See the video entitled, "Data Models, Part 3: Relational vs. Transactional Models" for more information.
+
+8.
+Question 8
+When using the "CREATE TABLE" command and creating new columns for that table, which of the following statements is true?
+
+1 / 1 point
+
+You must  assign a data type to each column
+
+
+You can create the table and then assign data types later
+
+
+You must insert data into all the columns while creating the table
+
+Correct
+See the video entitled, "Creating Tables" for more information.
+
+9.
+Question 9
+Look at the values in the two columns below. Based on the values in each column, which column could potentially be used as a primary key?
+
+Column 1	Column 2
+5	2
+6	4
+1	5
+2	5
+34	32
+8	6
+9	4
+1 / 1 point
+
+Column 1
+
+
+Column 2
+
+
+Column 1 OR Column 2
+
+Correct
+See the video entitled, "Creating Tables" for more information.
+
+10.
+Question 10
+In order to retrieve data from a table with SQL, every SQL statement must contain?
+
+1 / 1 point
+
+CREATE
+
+
+SELECT
+
+
+WHERE
+
+
+FIND
+
+Correct
+See the video entitled, "Retrieving Data with a Select Statement" for more information.
 
 
 
