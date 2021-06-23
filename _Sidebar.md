@@ -1,4 +1,2 @@
-## Week - 1
-## Week - 2
-## Week - 3
-## Week - 4
+## [W3 School](https://www.w3schools.com/) 
+## [LeetCode](https://leetcode.com/problemset/database)
