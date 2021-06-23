@@ -84,7 +84,8 @@ _**Q. 6 The ER diagram below is depicting what kind of relationship between the 
 * **One-to-many**
 * Many-to-one
 * Many-to-many
-![https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/GRZWnMmPEeennA48Ffy7uA_9f7f93871411ee0036a5e3e1a549e0de_2017_11_14_14_56_19_ChinookDatabaseSchema.png_690_557_.png?expiry=1624579200000&hmac=DQMUXMAR3p1haO18NXJy6EP-uar0oJQ8JtfLJ_WrIfY](ER Diagram)
+
+***
 
 7.
 Question 7
@@ -314,3 +315,5 @@ Filter data from multiple tables.
 - Retrieve data from multiple tables. 
 
 Create new tables.
+
+***
