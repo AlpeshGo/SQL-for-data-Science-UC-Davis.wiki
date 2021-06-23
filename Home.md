@@ -27,7 +27,7 @@ _**Q. 1 Select the jobs below that may use SQL in their work (select all that ap
 * **DBA**
 ----------------------------------------------------------------------------------------------
 
-_**Q. 2How does a data scientist and DBA differ in how they use SQL?**_
+_**Q. 2 How does a data scientist and DBA differ in how they use SQL?**_
 
 * **DBAs manage the database for other users.**
 * DBA’s are the only ones who merge datasets together. 
@@ -37,27 +37,20 @@ _**Q. 2How does a data scientist and DBA differ in how they use SQL?**_
 
 **_Q. 3 Which of the following statements are true of Entity Relationship (ER) Diagrams?_**
 
-*** They usually are represented in a visual format.**
-*** They show you the relationships between tables.**
-***They are usually a representation of a business process.**
+* **They usually are represented in a visual format.**
+* **They show you the relationships between tables.**
+* **They are usually a representation of a business process.**
 * They only represent entities in the diagram.
 * They speed up your querying time. 
-*** They identify the Primary Keys**
+* **They identify the Primary Keys**
 ----------------------------------------------------------------------------------------------
 
 _**Q. 4 Select the query below that will retrieve all columns from the customers table.**_
 
-1
-SELECT (*) FROM customers
-
-1
-SELECT * FROM customers
-
-1
-RETRIEVE * FROM customers
-
-123456789
-SELECT
+* SELECT (*) FROM customers
+* **SELECT * FROM customers**
+* RETRIEVE * FROM customers
+* SELECT
 FirstName
 ,LastName
 ,Address
@@ -66,14 +59,8 @@ FirstName
 ,ZipCode
 ,PhoneNumber
 FROM customers
-Correct
-See the video entitled, "Retrieving Data with a Select Statement" for more information.
-
-5.
-Question 5
-Select the query that will retrieve only the Customer First Name, Last Name, and Company.
-
-1 / 1 point
+----------------------------------------------------------------------------------------------
+_**Q. 5 Select the query that will retrieve only the Customer First Name, Last Name, and Company.**_
 
 123456
 SELECT
