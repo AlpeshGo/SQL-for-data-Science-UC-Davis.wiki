@@ -61,56 +61,30 @@ FirstName
 FROM customers
 ----------------------------------------------------------------------------------------------
 _**Q. 5 Select the query that will retrieve only the Customer First Name, Last Name, and Company.**_
-
-123456
-SELECT
+* SELECT
 FirstName 
 LastName 
 Company
 FROM customers
-
-
-123456
-SELECT
+* SELECT
 FirstName 
 ,LastName
  Company
 FROM customers
+* **SELECT **
+**FirstName**
+**,LastName**
+**,Company**
+**FROM customers**
+* SELECT * FROM customers
+----------------------------------------------------------------------------------------------
 
-
-123456
-SELECT 
-FirstName
-,LastName
-,Company
-FROM customers
-
-
-1
-SELECT * FROM customers
-Correct
-See the video entitled, "Retrieving Data with a Select Statement" for more information.
-
-6.
-Question 6
-The ER diagram below is depicting what kind of relationship between the EMPLOYEES and CUSTOMERS tables?
-
-
-1 / 1 point
-
-One-to-one
-
-
-One-to-many
-
-
-Many-to-one
-
-
-Many-to-many
-
-Correct
-See the video entitled, "Data Models, Part 3: Relational vs. Transactional Models" for more information.
+_**Q. 6 The ER diagram below is depicting what kind of relationship between the EMPLOYEES and CUSTOMERS tables?**_
+* One-to-one
+* **One-to-many**
+* Many-to-one
+* Many-to-many
+![https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/GRZWnMmPEeennA48Ffy7uA_9f7f93871411ee0036a5e3e1a549e0de_2017_11_14_14_56_19_ChinookDatabaseSchema.png_690_557_.png?expiry=1624579200000&hmac=DQMUXMAR3p1haO18NXJy6EP-uar0oJQ8JtfLJ_WrIfY](ER Diagram)
 
 7.
 Question 7
