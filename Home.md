@@ -20,7 +20,7 @@ We introduced ER diagrams and the concept of database modeling in this module. N
 
 ***
 
-## Weelk-1 Quiz
+## Week-1 Quiz
 
 _**Q. 1 Select the jobs below that may use SQL in their work (select all that apply).**_
 
